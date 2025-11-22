@@ -12,7 +12,7 @@
   <a href="https://www.youtube.com/@ShemOgweno">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube"/>
   </a>
-  <a href="mailto:youremail@example.com">
+  <a href="mailto:ogwenoshem@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"/>
   </a>
 </p>
